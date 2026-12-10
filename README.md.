@@ -1,0 +1,40 @@
+MyCSFirst – Educational Management System
+
+About the Project
+
+MyCSFirst is a C-based educational management system designed to organize and manage educational activities.
+
+The application provides different functionalities for administrators, teachers, and students.
+
+Features
+
+* User registration and login
+* Administrator management
+* Teacher management
+* Student management
+* Course management
+* Student progress tracking
+* File-based data storage
+
+Technologies Used
+
+* C Programming Language
+* Structures (Structs)
+* Binary File Handling
+
+Project Structure
+
+* main.c – Main source code of the application.
+* README.md – Project documentation.
+
+How to Run
+
+1. Download or clone the repository.
+2. Open the project using Code::Blocks.
+3. Build and run the program.
+
+Author
+
+Andreina Kosova
+
+Informatics Engineering Student
